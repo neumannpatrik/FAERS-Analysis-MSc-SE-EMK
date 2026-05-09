@@ -1,0 +1,9 @@
+datalibs/
+processed/
+analysis/Exports/
+analysis/**/*.png
+analysis/**/*.xlsx
+analysis/**/*.joblib
+Dokumentáció/
+~$*.docx
+*.duckdb

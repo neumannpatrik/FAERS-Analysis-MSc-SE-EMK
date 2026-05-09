@@ -1,0 +1,60 @@
+domain,code,label_hu
+rept_cod,EXP,Sürgősségi (15 napos) jelentés
+rept_cod,PER,Időszakos jelentés
+rept_cod,DIR,Közvetlen jelentés
+rept_cod,30DAY,30 napos jelentés
+rept_cod,5DAY,5 napos jelentés
+rept_cod,Other,Egyéb
+rept_cod,N/A,Nincs adat
+i_f_code,I,Első / kezdeti jelentés
+i_f_code,F,Utánkövető jelentés
+i_f_code,E,Vizsgálati jelentés
+i_f_code,D,Késői jelentés
+i_f_code,U,Ismeretlen típus
+i_f_code,Other,Egyéb
+i_f_code,N/A,Nincs adat
+sex,M,Férfi
+sex,F,Nő
+sex,UNK,Ismeretlen
+sex,N/A,Nincs adat
+age_grp,N,Újszülött
+age_grp,I,Csecsemő
+age_grp,C,Gyermek
+age_grp,T,Serdülő
+age_grp,A,Felnőtt
+age_grp,E,Idős
+age_grp,Other,Egyéb
+age_grp,N/A,Nincs adat
+occp_cod,MD,Orvos
+occp_cod,PH,Gyógyszerész
+occp_cod,HP,Egészségügyi szakember
+occp_cod,OT,Egyéb egészségügyi szakember
+occp_cod,LW,Ügyvéd
+occp_cod,CN,Fogyasztó
+occp_cod,Other,Egyéb
+occp_cod,N/A,Nincs adat
+role_cod,PS,Elsődleges gyanúsított szer
+role_cod,SS,Másodlagos gyanúsított szer
+role_cod,C,Együttes (kísérő) szer
+role_cod,I,Kölcsönható szer
+role_cod,Other,Egyéb
+role_cod,N/A,Nincs adat
+outc_cod,DE,Halál
+outc_cod,LT,Életveszély
+outc_cod,HO,Kórházi kezelés / megnyúlt ott tartózkodás
+outc_cod,DS,Maradandó fogyatékosság
+outc_cod,CA,Születési rendellenesség / veleszületett rendellenesség
+outc_cod,RI,Szükséges beavatkozás
+outc_cod,OT,Egyéb súlyos esemény
+outc_cod,Other,Egyéb
+outc_cod,N/A,Nincs adat
+outc_cod,UNK,Ismeretlen kimenetel
+rept_cod,UNK,Ismeretlen bejelentés típus
+i_f_code,UNK,Ismeretlen jelentés típus
+occp_cod,UNK,Ismeretlen foglalkozás
+age_grp,UNK,Ismeretlen korcsoport
+role_cod,UNK,Ismeretlen szerep
+covid_phase,Pandémia előtti időszak,Pandémia előtti időszak (2019-09-11 – 2020-03-10)
+covid_phase,Első félév (WHO járványnak nyilvánítás),Első félév / WHO járványnak nyilvánítás (2020-03-11 – 2020-09-10)
+covid_phase,Második félév,Második félév (2020-09-11 – 2021-03-10)
+ascii_period,OTHER,Egyéb
