@@ -1,3 +1,4 @@
+docs/
 datalibs/
 processed/
 analysis/Exports/
@@ -7,3 +8,4 @@ analysis/**/*.joblib
 Dokumentáció/
 ~$*.docx
 *.duckdb
+FAERS_specification.md
